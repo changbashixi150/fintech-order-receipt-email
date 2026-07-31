@@ -1,0 +1,9 @@
+{
+  "name": "fintech-order-receipt-email",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "send": "node --experimental-strip-types src/send-receipt.ts"
+  }
+}

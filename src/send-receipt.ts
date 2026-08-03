@@ -5,6 +5,8 @@ type EmailReply = {
   metadata?: Record<string, unknown>;
 };
 
+export {};
+
 const apiKey = process.env.INFRAI_API_KEY;
 
 if (!apiKey) {
